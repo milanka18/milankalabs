@@ -53,3 +53,4 @@ Contact Contact::fromString(const string& data) {
 
 bool Contact::isValid() const { return !firstName.empty() && !lastName.empty() && !email.empty() && !phones.empty(); }
 
+ 

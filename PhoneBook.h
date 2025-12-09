@@ -16,3 +16,4 @@ public:
     int getCount() const { return contacts.size(); }
     bool exists(const string& email) const;
 };
+ 

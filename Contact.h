@@ -39,3 +39,4 @@ public:
 	bool isValid() const;
 };
 
+ 

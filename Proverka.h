@@ -11,4 +11,4 @@ public:
 	static bool proverkaPhone(const string& phone);
 	static bool proverkaRu(const string& str);
 	static bool proverkaBirthDate(const string& date);
-};
+}; 
